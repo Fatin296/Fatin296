@@ -13,7 +13,7 @@
 
 - 📫 How to reach me **fatinehsansafi@gmail.com**
 
-- 👨‍💻 Check out my portfolio website at **https://fatinehsan.vercel.app**
+- 👨‍💻 Check out my portfolio website at **https://fatinehsan.pages.dev**
 
 - ⚡ Fun fact **I think I am a noob! :3**
 
